@@ -1,0 +1,28 @@
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+
+# Rust
+**/target/
+**/*.rs.bk
+
+# JavaScript
+**/node_modules/
+**/dist/
+**/.vite/
+**/coverage/
+
+# System / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Temporary and local data
+*.log
+*.tmp
+*.bak
+**/__pycache__/
+**/.pytest_cache/
