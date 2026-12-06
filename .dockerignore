@@ -1,0 +1,15 @@
+.git
+.github
+.env
+.env.*
+!/.env.example
+**/target
+**/node_modules
+**/dist
+**/coverage
+**/.vite
+**/__pycache__
+*.log
+*.tmp
+*.bak
+.DS_Store
